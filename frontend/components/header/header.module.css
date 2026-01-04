@@ -1,0 +1,23 @@
+.HeaderContainer {
+  justify-content: center;
+  display: flex;
+  flex-direction: row;
+  flex: 3;
+}
+
+.LogoContainer {
+  flex: 1;
+}
+
+.ButtonContainer {
+  display: flex;
+  flex: 1;
+  justify-content: end;
+}
+
+.NavButton {
+  background-color: transparent;
+  border: none;
+}
+
+
