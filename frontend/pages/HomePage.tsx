@@ -6,11 +6,12 @@ import TextCardWithButton from "../components/text-card-with-button/text-card-wi
 import VideoCard from "../components/video-card/video-card";
 import Location from "../components/location/location";
 import Footer from "../components/footer/footer";
+import BookingForm from "../components/booking-form/booking-form";
 
 function HomePage() {
   return (
     <>
-      <Banner text="hello"/>
+      <Banner text="hello" />
       <Header />
       <VideoCard />
       <TextCardWithButton />

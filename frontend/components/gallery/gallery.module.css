@@ -1,0 +1,15 @@
+.galleryContainer {
+  background-color: brown;
+  border-radius: 10px;
+  max-width: 50rem;
+}
+
+.galleryRow {
+  display: flex;
+}
+
+.galleryRowsContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

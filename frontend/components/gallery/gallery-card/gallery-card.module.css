@@ -1,0 +1,10 @@
+.cardContainer {
+  overflow: hidden;
+  max-width: 10rem;
+  justify-content: center;
+}
+
+.photoContainer {
+  height: 10rem;
+
+}

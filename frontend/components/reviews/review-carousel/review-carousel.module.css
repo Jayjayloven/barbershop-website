@@ -1,0 +1,43 @@
+.imageRowContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.leftImage, .rightImage {
+    height: 300px;
+    width: 200px;
+    border-radius: 5px; 
+    align-self: center;
+    object-fit: cover;
+    opacity: 60%;
+}
+
+
+
+.centerImage {
+    height: 350px;
+    width: 300px;
+    border-radius: 5px;
+    z-index: 9998;
+    object-fit: cover;
+}
+
+.imageContainer {
+    display: flex;
+}
+
+.buttonContainer {
+    width: 700px;
+    display: flex;
+    justify-content: space-between;
+    align-self: center;
+    z-index: 9999;
+    position: absolute;
+}
+
+.ReviewCarouselContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
